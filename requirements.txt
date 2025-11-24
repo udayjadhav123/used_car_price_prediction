@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+streamlit
+numpy
+How to run 
+
+Open vs code 
